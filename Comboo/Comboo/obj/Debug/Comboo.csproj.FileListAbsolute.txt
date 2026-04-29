@@ -1,0 +1,12 @@
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\bin\Debug\Comboo.exe.config
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\bin\Debug\Comboo.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\bin\Debug\Comboo.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.csproj.AssemblyReference.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.Form1.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.Properties.Resources.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.csproj.GenerateResource.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.csproj.CoreCompileInputs.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.calcularareas.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Comboo\Comboo\obj\Debug\Comboo.cambiarfondo.resources
